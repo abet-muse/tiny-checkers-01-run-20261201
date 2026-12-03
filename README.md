@@ -6,7 +6,7 @@
 Entry for the make.fun bounty
 [The strongest checkers engine in 4 KB of Python](https://make.fun/bounty/tiny-checkers-01-run-20261201).
 
-`main.py` (4,073 bytes) is the whole engine: an lzma-compressed payload and
+`main.py` (4,082 bytes) is the whole engine: an lzma-compressed payload and
 its unpacker, inside the 4,096-byte cap, Python 3.13 standard library only.
 It plays the house ladder through the env at `MAKEFUN_ENV_URL`
 (POST /game, POST /move), English draughts as OpenSpiel plays it: men step
@@ -44,8 +44,8 @@ never a clock, so replays play the same moves:
   (6k / 8k / 11k / 16k / 24k across the five tiers), hard-capped at
   1.5×; no clock is ever read, so a replay makes the same moves.
 
-Verified locally on the kit's practice trial-0: rated Elo 1168 over 24
-games (8 won, 12 drawn, 4 lost, all by the rules — no timeouts, no
+Verified locally on the kit's practice trial-0: rated Elo 1211 over 24
+games (4 won, 14 drawn, 6 lost, all by the rules — no timeouts, no
 refused moves); the readable source passes an 11-point rules
 self-check (compulsory captures, completed jumps, crowning ends the
 move, no backward captures for men, and the rest).
